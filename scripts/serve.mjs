@@ -12,7 +12,7 @@ const types = {
   '.json': 'application/json; charset=utf-8',
   '.md': 'text/plain; charset=utf-8',
 };
-const surfaces = /^\/(styles\.css|cosmic\.css|cosmic\.html|v1\.css|v1\.html|index\.html|council\.html|council\.css|releases\.html|releases\.css|docs\/decisions\/council-v0\.md|src\/[a-z0-9-]+\.mjs|data\/[a-z0-9-]+\.json)$/;
+const surfaces = /^\/(styles\.css|cosmic\.css|cosmic\.html|v1\.css|v1\.html|index\.html|council\.html|council\.css|frontdoors\.html|releases\.html|releases\.css|docs\/decisions\/council-v0\.md|src\/[a-z0-9-]+\.mjs|data\/[a-z0-9-]+\.json)$/;
 const commonsPub = new Set([
   '/builds/commons-pub/index.html',
   '/builds/commons-pub/styles.css',
