@@ -2,6 +2,14 @@
 
 **One identity. Many paths.** A topology-first environment for discovering repositories, tools, databases, APIs, agents and the relationships between them. GitHub is the initial bounded source and route; source ownership stays with its owner.
 
+## Place in the Atlas ecosystem
+
+Hub Tech Codex is the discovery and topology research surface of the Atlas ecosystem. It makes identities, relationships, paths and source observations inspectable while leaving canonical ownership with each source. The local dependency proof is inert and live Atlas/Swarm/Diamond federation remains unimplemented as documented below.
+
+[Swarm Home Hub](https://github.com/hometradescompany-director/Swarm-Home-Hub) provides a separate bounded agent-residence architecture; [Atlas Masa Adapter](https://github.com/hometradescompany-director/atlas-masa-adapter) is an independent integration project.
+
+**Explore the wider ecosystem:** [Endless Technologies](https://endless-technologies.tech/) · [Public engineering portfolio](https://github.com/hometradescompany-director#selected-public-projects).
+
 ## Run the environment
 
 Requires Node.js 22 or later. No packages to install.
